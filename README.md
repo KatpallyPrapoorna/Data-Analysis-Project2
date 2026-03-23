@@ -1,6 +1,6 @@
-# Data-Analysis-Project2
-# 🏡 Airbnb Data Analysis (EDA Project)
 
+# 🏡 Airbnb Data Analysis (EDA Project)
+This project analyzes Airbnb listing data to explore pricing patterns and factors influencing listing costs. Using Python libraries such as Pandas, NumPy, Matplotlib, Seaborn, and DateTime, the project uncovers insights related to location, availability, and seasonal trends.
 ## 📌 Overview
 This project performs **Exploratory Data Analysis (EDA)** on an Airbnb dataset to uncover insights about pricing, availability, and listing patterns.
 
